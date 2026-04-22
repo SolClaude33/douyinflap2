@@ -13,336 +13,164 @@ interface Translations {
 
 export const translations: Translations = {
   // Brand
-  brandName: {
-    zh: '抖领',
-    en: 'DouyinClaim',
-  },
-  
+  brandName: { zh: '抖领金库', en: 'DouyinVault' },
+
   // Navbar
-  howItWorks: {
-    zh: '如何运作',
-    en: 'How It Works',
-  },
-  connectWallet: {
-    zh: '连接钱包',
-    en: 'Connect Wallet',
-  },
-  connecting: {
-    zh: '连接中...',
-    en: 'Connecting...',
-  },
-  home: {
-    zh: '首页',
-    en: 'Home',
-  },
-  backToHome: {
-    zh: '返回首页',
-    en: 'Back to Home',
-  },
-  
-  // Hero Section
-  nowOnFlap: {
-    zh: '现已上线 Flap Network',
-    en: 'Now on Flap Network',
-  },
-  monetizeYourInfluence: {
-    zh: '将你的抖音影响力变现',
-    en: 'Monetize your influence on',
-  },
+  howItWorks: { zh: '如何运作', en: 'How It Works' },
+  connectWallet: { zh: '连接钱包', en: 'Connect Wallet' },
+  connecting: { zh: '连接中...', en: 'Connecting...' },
+  home: { zh: '首页', en: 'Home' },
+  backToHome: { zh: '返回首页', en: 'Back to Home' },
+  wrongNetwork: { zh: '切换到BNB链', en: 'Switch to BNB Chain' },
+  watchDouyins: { zh: '观看抖音', en: 'Watch Douyins' },
+
+  // Hero
+  nowOnFlap: { zh: 'BNB链 · 由Flap手续费驱动', en: 'BNB Chain · Powered by Flap Fees' },
+  heroTitle1: { zh: '观看抖音，', en: 'Watch Douyins,' },
+  heroTitle2: { zh: '赚取BNB', en: 'Earn BNB' },
   heroDescription: {
-    zh: '首个去中心化平台，以透明和自动化的方式奖励你的抖音视频真实互动。',
-    en: 'The first decentralized platform that rewards the real engagement of your Douyin videos transparently and automatically.',
+    zh: '持有我们的代币，观看精选抖音内容，即可从Flap网络的交易手续费中获得BNB奖励。持有者瓜分所有收益。',
+    en: 'Hold our token, watch curated Douyin content, and earn BNB from Flap network trading fees. All fees go directly to holders.',
   },
-  videoTest: {
-    zh: '视频测试',
-    en: 'Video Test',
+  startWatching: { zh: '连接钱包开始赚取', en: 'Connect Wallet & Start Earning' },
+  goToWatch: { zh: '开始观看', en: 'Start Watching' },
+
+  // Vault counter
+  vaultPool: { zh: '金库总额', en: 'Vault Pool' },
+  rewardRate: { zh: '每个抖音奖励', en: 'Reward per Douyin' },
+  activeHolders: { zh: '活跃持有者', en: 'Active Holders' },
+  availableVideos: { zh: '精选视频', en: 'Curated Videos' },
+  liveCounter: { zh: '实时累计', en: 'Accumulating Live' },
+
+  // Eligibility
+  eligibilityTitle: { zh: '资格验证', en: 'Eligibility Check' },
+  eligibilityDesc: {
+    zh: '完成以下步骤即可开始赚取BNB',
+    en: 'Complete the steps below to start earning BNB',
   },
-  
-  // Dashboard
-  yourActiveClaims: {
-    zh: '你的活跃申领',
-    en: 'Your Active Claims',
+  step1Title: { zh: '连接钱包', en: 'Connect Wallet' },
+  step1Desc: { zh: '使用MetaMask或WalletConnect连接', en: 'Connect with MetaMask or WalletConnect' },
+  step2Title: { zh: '持有10,000代币', en: 'Hold 20,000 TOKEN' },
+  step2Desc: { zh: '在BNB链上持有至少20,000个代币', en: 'Hold at least 20,000 TOKEN on BNB Chain' },
+  step3Title: { zh: '观看并赚取', en: 'Watch & Earn' },
+  step3Desc: { zh: '每观看一个完整抖音获得0.001 BNB', en: 'Earn 0.001 BNB per complete Douyin' },
+  eligibleBanner: { zh: '✓ 您已符合资格 — 开始观看', en: '✓ You\'re eligible — Start Watching' },
+  notConnected: { zh: '请先连接您的钱包', en: 'Please connect your wallet first' },
+  notHolder: { zh: '您需要至少20,000个代币才能参与', en: 'You need at least 20,000 TOKEN to participate' },
+  buyToken: { zh: '在Flap购买代币', en: 'Buy TOKEN on Flap' },
+  checkingBalance: { zh: '正在验证持有量...', en: 'Verifying holdings...' },
+
+  // How it works (home strip)
+  howItWorksTitle: { zh: '如何运作', en: 'How It Works' },
+  howItWorksDescription: {
+    zh: 'Flap网络上的每笔代币交易都会产生手续费，这些手续费进入金库，由观看抖音的持有者瓜分。',
+    en: 'Every token trade on Flap generates fees that flow into the vault, distributed to holders who watch Douyins.',
   },
-  viewHistory: {
-    zh: '查看历史',
-    en: 'View History',
-  },
-  noActiveClaims: {
-    zh: '你没有活跃的申领。连接你的抖音账户开始获取奖励。',
-    en: 'You have no active claims. Connect your Douyin account to start earning rewards.',
-  },
-  linkDouyinAccount: {
-    zh: '绑定抖音账户',
-    en: 'Link Douyin Account',
-  },
-  
+  hiw1Title: { zh: '持有代币', en: 'Hold TOKEN' },
+  hiw1Desc: { zh: '在BNB链上持有至少20,000个代币以获得参与资格', en: 'Hold at least 20,000 TOKEN on BNB Chain to qualify' },
+  hiw2Title: { zh: '观看精选抖音', en: 'Watch Curated Douyins' },
+  hiw2Desc: { zh: '浏览我们精选的抖音内容，每个视频自动计时', en: 'Browse our curated Douyin feed — each video auto-timed' },
+  hiw3Title: { zh: '赚取BNB', en: 'Earn BNB' },
+  hiw3Desc: { zh: '每看完一个视频累积0.001 BNB，由金库主手动分配', en: 'Accumulate 0.001 BNB per video, distributed manually from the vault' },
+
   // Footer
-  documentation: {
-    zh: '文档',
-    en: 'Documentation',
+  documentation: { zh: '文档', en: 'Docs' },
+  support: { zh: '支持', en: 'Support' },
+  terms: { zh: '条款', en: 'Terms' },
+  privacy: { zh: '隐私', en: 'Privacy' },
+  poweredBy: { zh: '由Flap Network提供支持', en: 'Powered by Flap Network' },
+
+  // Watch page
+  watchTitle: { zh: '观看抖音并赚取', en: 'Watch Douyins & Earn' },
+  watchDesc: { zh: '观看完整视频以累积BNB奖励', en: 'Watch each video completely to accumulate BNB rewards' },
+  sessionEarnings: { zh: '本次收益', en: 'Session Earnings' },
+  videosWatched: { zh: '已完成视频', en: 'Douyins Completed' },
+  earnedThisSession: { zh: '本次累计', en: 'Earned This Session' },
+  watchProgress: { zh: '观看进度', en: 'Watch Progress' },
+  videoOf: { zh: '视频', en: 'Video' },
+  openOnDouyin: { zh: '在抖音打开', en: 'Open on Douyin' },
+  distributionNote: {
+    zh: '奖励由金库主每周手动分配到您的钱包',
+    en: 'Rewards are manually distributed to your wallet weekly by the vault owner',
   },
-  support: {
-    zh: '支持',
-    en: 'Support',
+  walletRequiredTitle: { zh: '需要连接钱包', en: 'Wallet Required' },
+  walletRequiredDesc: {
+    zh: '请连接您的BNB钱包并持有20,000个代币以开始观看',
+    en: 'Connect your BNB wallet and hold 20,000 TOKEN to start watching',
   },
-  terms: {
-    zh: '条款',
-    en: 'Terms',
+  holderRequiredTitle: { zh: '需要持有代币', en: 'Token Required' },
+  holderRequiredDesc: {
+    zh: '您需要在BNB链上持有至少20,000个代币才能访问此页面',
+    en: 'You need at least 20,000 TOKEN on BNB Chain to access this page',
   },
-  privacy: {
-    zh: '隐私',
-    en: 'Privacy',
+  videoLoading: { zh: '视频加载中...', en: 'Loading video...' },
+  videoNotLoading: { zh: '视频无法显示？', en: "Video not loading?" },
+  clickToOpen: { zh: '点击在抖音打开', en: 'Click to open on Douyin' },
+  nextVideoIn: { zh: '下一个视频', en: 'Next video' },
+  completed: { zh: '已完成！+0.001 BNB', en: 'Completed! +0.001 BNB' },
+
+  // How It Works page
+  howItWorksPageTitle: { zh: '如何运作', en: 'How It Works' },
+  howItWorksPageDesc: {
+    zh: '抖领金库将Flap代币交易手续费直接奖励给观看抖音内容的代币持有者。',
+    en: 'DouyinVault routes Flap token trading fees directly to token holders who watch Douyin content.',
   },
-  
-  // Video Test Page
-  videoTestTitle: {
-    zh: '视频测试',
-    en: 'Video Test',
+  vaultMechanicsTitle: { zh: '金库运作机制', en: 'Vault Mechanics' },
+  vaultMechanicsDesc: {
+    zh: '每次您的代币在Flap网络上被交易，就会产生手续费。这些手续费积累在金库中，定期分配给活跃持有者。',
+    en: 'Every time the token is traded on Flap Network, fees are generated. These fees accumulate in the vault and are periodically distributed to active holders.',
   },
-  videoTestDescription: {
-    zh: '观看我们的预言机如何实时监控互动',
-    en: 'Watch how our oracle monitors engagement in real-time',
+  mechanic1: { zh: '代币在Flap上交易产生手续费', en: 'Token trades on Flap generate fees' },
+  mechanic2: { zh: '手续费积累在金库中', en: 'Fees accumulate in the vault' },
+  mechanic3: { zh: '持有者通过观看抖音赚取份额', en: 'Holders earn their share by watching Douyins' },
+  mechanic4: { zh: '每周手动分配到钱包', en: 'Distributed weekly to wallets manually' },
+  requirementsTitle: { zh: '参与要求', en: 'Requirements' },
+  req1: { zh: '在BNB链上持有至少20,000个代币', en: 'Hold at least 20,000 TOKEN on BNB Chain' },
+  req2: { zh: '连接兼容BNB链的钱包（MetaMask等）', en: 'Connect a BNB Chain-compatible wallet (MetaMask, etc.)' },
+  req3: { zh: '观看精选抖音内容（每个1分钟）', en: 'Watch curated Douyin content (1 min per video)' },
+  req4: { zh: '等待每周手动分配', en: 'Wait for weekly manual distribution' },
+
+  // FAQ
+  faq: { zh: '常见问题', en: 'FAQ' },
+  faqDescription: { zh: '关于抖领金库您需要了解的一切', en: 'Everything you need to know about DouyinVault' },
+  faq1Q: { zh: '什么是Flap网络？', en: 'What is Flap Network?' },
+  faq1A: {
+    zh: 'Flap是BNB链上的meme代币平台，每笔交易会产生手续费。这些手续费流入我们的金库，分配给持有代币并观看抖音内容的用户。',
+    en: 'Flap is a meme token platform on BNB Chain where every trade generates fees. These fees flow into our vault and are distributed to token holders who watch Douyin content.',
   },
-  verifiedByFlap: {
-    zh: 'Flap 预言机验证',
-    en: 'Verified by Flap Oracle',
+  faq2Q: { zh: '我需要持有多少代币？', en: 'How many tokens do I need?' },
+  faq2A: {
+    zh: '最少20,000个代币。您可以在Flap平台上购买我们的代币。钱包连接后，网站会自动验证您的余额。',
+    en: 'A minimum of 20,000 TOKEN. You can buy our token on the Flap platform. Your balance is verified automatically when you connect your wallet.',
   },
-  videoTestInfo: {
-    zh: '测试视频 - 抖音申领',
-    en: 'Test Video - Douyin Claim',
+  faq3Q: { zh: '奖励何时发放？', en: 'When are rewards distributed?' },
+  faq3A: {
+    zh: '奖励每周由金库主手动发送到您的钱包地址。系统会记录您的观看历史，确保公平分配。',
+    en: 'Rewards are sent manually to your wallet address every week by the vault owner. Your viewing history is recorded to ensure fair distribution.',
   },
-  videoTestInfoDescription: {
-    zh: '此视频正在由我们的去中心化预言机实时监控。每次互动（点赞、评论、分享）都会在 Flap 区块链上记录和验证。',
-    en: 'This video is being monitored in real-time by our decentralized oracle. Every interaction (like, comment, share) is recorded and verified on the Flap blockchain.',
+  faq4Q: { zh: '视频观看有什么要求？', en: 'What counts as a completed video?' },
+  faq4A: {
+    zh: '每个抖音视频需要观看完整的60秒计时。视频将自动轮播，计时器满后自动计入您的收益。',
+    en: 'Each Douyin requires the full 60-second timer to complete. Videos rotate automatically, and the timer must finish for earnings to count.',
   },
-  viewOnDouyin: {
-    zh: '在抖音查看',
-    en: 'View on Douyin',
-  },
-  liveChat: {
-    zh: '实时聊天',
-    en: 'Live Chat',
-  },
-  realTimeInteraction: {
-    zh: '实时互动',
-    en: 'Real-time interaction',
-  },
+
+  // Live chat
+  liveChat: { zh: '实时聊天', en: 'Live Chat' },
+  realTimeInteraction: { zh: '持有者专属频道', en: 'Holders-only channel' },
   welcomeMessage: {
-    zh: '欢迎来到 DouyinClaim 视频测试！此视频正在由我们的预言机实时监控。',
-    en: 'Welcome to DouyinClaim Video Test! This video is being monitored by our oracle in real-time.',
+    zh: '欢迎来到抖领金库！观看抖音，赚取BNB。',
+    en: 'Welcome to DouyinVault! Watch Douyins, earn BNB.',
   },
   systemResponse: {
-    zh: '消息已收到。此视频的互动正在区块链上记录。',
-    en: 'Message received. The engagement of this video is being recorded on the blockchain.',
+    zh: '消息已收到。继续观看以累积奖励。',
+    en: 'Message received. Keep watching to accumulate rewards.',
   },
-  typeMessage: {
-    zh: '输入消息...',
-    en: 'Type a message...',
-  },
-  activeVerification: {
-    zh: '验证进行中',
-    en: 'Active Verification',
-  },
-  activeVerificationDesc: {
-    zh: '预言机正在实时监控所有互动',
-    en: 'The oracle is monitoring all interactions in real-time',
-  },
-  blockchainRecord: {
-    zh: '区块链记录',
-    en: 'Blockchain Record',
-  },
-  blockchainRecordDesc: {
-    zh: '每次申领都在 Flap Network 上不可篡改地记录',
-    en: 'Every claim is recorded immutably on Flap Network',
-  },
-  automaticRewards: {
-    zh: '自动奖励',
-    en: 'Automatic Rewards',
-  },
-  automaticRewardsDesc: {
-    zh: '代币根据互动自动分配',
-    en: 'Tokens are distributed automatically based on engagement',
-  },
-  
-  // How It Works Page
-  howItWorksTitle: {
-    zh: '如何运作',
-    en: 'How It Works',
-  },
-  howItWorksDescription: {
-    zh: '将 Flap 生态系统的创作者费用路由给抖音创作者。安全、透明、自动化。',
-    en: 'Route creator fees from the Flap ecosystem to Douyin creators. Secure, transparent, and automated.',
-  },
-  realTimeVerification: {
-    zh: '实时验证',
-    en: 'Real-time Verification',
-  },
-  verificationWithFlap: {
-    zh: '使用 Flap 预言机实时验证',
-    en: 'Real-time verification with Flap Oracle',
-  },
-  verificationDescription: {
-    zh: '我们连接到 Flap 区块链的预言机持续扫描你在抖音视频上的互动。每个点赞、评论和分享都以去中心化和安全的方式进行验证。',
-    en: 'Our oracle connected to the Flap blockchain continuously scans interactions on your Douyin videos. Every like, comment, and share is verified in a decentralized and secure manner.',
-  },
-  decentralizedValidation: {
-    zh: '去中心化验证',
-    en: 'Decentralized Validation',
-  },
-  noIntermediaries: {
-    zh: '无中介，只有可审计的代码',
-    en: 'No intermediaries, just auditable code',
-  },
-  instantProcessing: {
-    zh: '即时处理',
-    en: 'Instant Processing',
-  },
-  rewardsCalculatedRealTime: {
-    zh: '你的奖励实时计算',
-    en: 'Your rewards are calculated in real-time',
-  },
-  fullyTransparent: {
-    zh: '完全透明',
-    en: 'Fully Transparent',
-  },
-  verifyOnBlockchain: {
-    zh: '在区块链上验证每笔交易',
-    en: 'Verify every transaction on the blockchain',
-  },
-  simpleWorkflow: {
-    zh: '简单的工作流程',
-    en: 'Simple Workflow',
-  },
-  chooseYourRole: {
-    zh: '选择你的角色并了解如何开始',
-    en: 'Choose your role and discover how to start',
-  },
-  forCreators: {
-    zh: '创作者',
-    en: 'For Creators',
-  },
-  forEarners: {
-    zh: '赚取者',
-    en: 'For Earners',
-  },
-  connectYourWallet: {
-    zh: '连接你的钱包',
-    en: 'Connect Your Wallet',
-  },
-  connectWalletDesc: {
-    zh: '连接与 Flap Network 兼容的钱包。我们推荐 MetaMask 或 WalletConnect 以获得最佳体验。',
-    en: 'Connect your wallet compatible with Flap Network. We recommend MetaMask or WalletConnect for the best experience.',
-  },
-  linkDouyinAccountStep: {
-    zh: '绑定你的抖音账户',
-    en: 'Link your Douyin account',
-  },
-  linkDouyinDesc: {
-    zh: '使用你的钱包签名消息以安全地绑定你的抖音账户。我们不会分享你的凭证。',
-    en: 'Sign a message with your wallet to securely link your Douyin account. We do not share your credentials.',
-  },
-  dataProtected: {
-    zh: '你的数据受端到端加密保护',
-    en: 'Your data is protected with end-to-end encryption',
-  },
-  automateFeeCollection: {
-    zh: '自动收取费用',
-    en: 'Automate fee collection',
-  },
-  automateFeeDesc: {
-    zh: '我们的系统根据你的互动自动将 Flap 生态系统的费用路由到你的账户。',
-    en: 'Our system automatically routes fees from the Flap ecosystem to your account based on your engagement.',
-  },
-  startNow: {
-    zh: '立即开始',
-    en: 'Start Now',
-  },
-  verifyDouyinActivity: {
-    zh: '验证你的抖音活动',
-    en: 'Verify your Douyin activity',
-  },
-  verifyDouyinDesc: {
-    zh: '连接你的抖音账户，以便预言机可以实时验证你的互动（点赞、评论、分享）。',
-    en: 'Connect your Douyin account so the oracle can verify your interactions (likes, comments, shares) in real-time.',
-  },
-  automaticVerification: {
-    zh: '自动验证',
-    en: 'Automatic verification',
-  },
-  noKYC: {
-    zh: '无 KYC',
-    en: 'No KYC',
-  },
-  claimAirdrops: {
-    zh: '申领你的可用空投',
-    en: 'Claim your available airdrops',
-  },
-  claimAirdropsDesc: {
-    zh: '验证你的活动后，你可以直接从仪表板查看和申领累积的奖励。',
-    en: 'Once your activity is verified, you can view and claim your accumulated rewards directly from the dashboard.',
-  },
-  estimatedRewards: {
-    zh: '预估奖励',
-    en: 'Estimated Rewards',
-  },
-  instantSettlement: {
-    zh: '即时结算',
-    en: 'Instant Settlement',
-  },
-  instantSettlementDesc: {
-    zh: '直接在你的钱包中接收代币。无延迟，无隐藏费用，只有基于你的互动的公平奖励。',
-    en: 'Receive your tokens directly in your wallet. No delays, no hidden fees, just fair rewards for your engagement.',
-  },
-  startEarning: {
-    zh: '开始赚取',
-    en: 'Start Earning',
-  },
-  faq: {
-    zh: '常见问题',
-    en: 'Frequently Asked Questions',
-  },
-  faqDescription: {
-    zh: '关于 DouyinClaim 你需要知道的一切',
-    en: 'Everything you need to know about DouyinClaim',
-  },
-  whatIsFlap: {
-    zh: '什么是 Flap？',
-    en: 'What is Flap?',
-  },
-  whatIsFlapAnswer: {
-    zh: 'Flap 是专为社交媒体和内容应用设计的第二层区块链。它提供快速交易、低费用和强大的内容创作者生态系统。DouyinClaim 建立在 Flap 上，以确保即时支付和去中心化验证。',
-    en: 'Flap is a layer 2 blockchain designed specifically for social media and content applications. It offers fast transactions, low fees, and a robust ecosystem for content creators. DouyinClaim is built on Flap to ensure instant payments and decentralized verification.',
-  },
-  areFundsSafe: {
-    zh: '我的资金安全吗？',
-    en: 'Are my funds safe?',
-  },
-  areFundsSafeAnswer: {
-    zh: '绝对安全。DouyinClaim 使用经过审计的智能合约，永远不会托管你的资金。所有交易在区块链上都是透明和可验证的。你的钱包是唯一控制你代币的实体。此外，我们使用最佳安全实践，我们的代码对公众开放审计。',
-    en: 'Absolutely. DouyinClaim uses audited smart contracts and never has custody of your funds. All transactions are transparent and verifiable on the blockchain. Your wallet is the only one that has control over your tokens. Additionally, we use best security practices and our code is open source for public audit.',
-  },
-  howOracleWorks: {
-    zh: '预言机如何工作？',
-    en: 'How does the Oracle work?',
-  },
-  howOracleWorksAnswer: {
-    zh: '我们的预言机是一个去中心化服务，将链下数据（如抖音互动）与 Flap 区块链连接。它使用多个验证节点来确保数据准确且不可被操纵。',
-    en: 'Our oracle is a decentralized service that connects off-chain data (like Douyin interactions) with the Flap blockchain. It uses multiple validator nodes to ensure data is accurate and cannot be manipulated.',
-  },
-  
+  typeMessage: { zh: '输入消息...', en: 'Type a message...' },
+
   // Language
-  language: {
-    zh: '语言',
-    en: 'Language',
-  },
-  chinese: {
-    zh: '中文',
-    en: 'Chinese',
-  },
-  english: {
-    zh: '英文',
-    en: 'English',
-  },
+  language: { zh: '语言', en: 'Language' },
+  chinese: { zh: '中文', en: 'Chinese' },
+  english: { zh: '英文', en: 'English' },
 };
 
 interface LanguageContextType {

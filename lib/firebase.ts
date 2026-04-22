@@ -39,14 +39,6 @@ let db: Firestore | null = null;
 if (hasFirebaseConfig(firebaseConfig)) {
   app = getApps().length ? getApp() : initializeApp(firebaseConfig);
   db = getFirestore(app);
-} else {
-  // Avoid spamming server logs in prod; this is mostly a DX hint for local setup.
-  if (typeof window !== "undefined") {
-    // eslint-disable-next-line no-console
-    console.warn(
-      "[firebase] Missing NEXT_PUBLIC_FIREBASE_* env vars. Live chat will be disabled until configured.",
-    );
-  }
 }
 
 export { app, db };
