@@ -3,6 +3,7 @@
 import { Button } from '@/components/ui/button';
 import { ConnectWalletButton } from '@/components/connect-wallet-button';
 import { LanguageSwitcher } from '@/components/language-switcher';
+import { TwitterButton } from '@/components/twitter-button';
 import { VideoTestLiveChat } from '@/components/video-test-live-chat';
 import { useLanguage } from '@/lib/i18n';
 import { useTokenHolder } from '@/lib/use-token-holder';
@@ -297,6 +298,7 @@ export default function WatchPage() {
           <Button variant="ghost" className="hidden md:inline-flex" asChild>
             <Link href="/how-it-works">{t('howItWorks')}</Link>
           </Button>
+          <TwitterButton />
           <LanguageSwitcher />
           <ConnectWalletButton />
         </div>

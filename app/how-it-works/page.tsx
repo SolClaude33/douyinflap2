@@ -5,6 +5,7 @@ import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from '@/
 import { Badge } from '@/components/ui/badge';
 import { LanguageSwitcher } from '@/components/language-switcher';
 import { ConnectWalletButton } from '@/components/connect-wallet-button';
+import { TwitterButton } from '@/components/twitter-button';
 import { useLanguage } from '@/lib/i18n';
 import { REWARD_PER_VIDEO } from '@/lib/token-config';
 import Image from 'next/image';
@@ -31,6 +32,7 @@ export default function HowItWorks() {
           <Button variant="ghost" asChild>
             <Link href="/">{t('home')}</Link>
           </Button>
+          <TwitterButton />
           <LanguageSwitcher />
           <ConnectWalletButton />
         </div>
@@ -222,10 +224,13 @@ export default function HowItWorks() {
               />
               <span className="font-semibold">{t('brandName')}</span>
             </Link>
-            <div className="flex gap-5 text-sm text-muted-foreground">
-              <a href="#" className="hover:text-foreground transition-colors">{t('terms')}</a>
-              <a href="#" className="hover:text-foreground transition-colors">{t('privacy')}</a>
-              <a href="#" className="hover:text-foreground transition-colors">{t('support')}</a>
+            <div className="flex items-center gap-5">
+              <TwitterButton />
+              <div className="flex gap-5 text-sm text-muted-foreground">
+                <a href="#" className="hover:text-foreground transition-colors">{t('terms')}</a>
+                <a href="#" className="hover:text-foreground transition-colors">{t('privacy')}</a>
+                <a href="#" className="hover:text-foreground transition-colors">{t('support')}</a>
+              </div>
             </div>
           </div>
         </div>

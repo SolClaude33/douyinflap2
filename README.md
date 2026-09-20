@@ -21,7 +21,7 @@ Your project is live at:
 - `NEXT_PUBLIC_TOKEN_ADDRESS`: DouyinFlap token contract address on BNB Chain.
 - `NEXT_PUBLIC_TWITTER_URL`: full public X/Twitter profile URL.
 
-Redeploy the project after changing either variable because `NEXT_PUBLIC_*` values are embedded during the Next.js build.
+The X button falls back to `https://x.com/` when its variable is empty. Redeploy the project after changing either variable because `NEXT_PUBLIC_*` values are embedded during the Next.js build.
 
 ## Build your app
 
