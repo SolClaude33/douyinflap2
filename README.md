@@ -1,4 +1,4 @@
-# DouyinClaim website
+# DouyinFlap website
 
 *Automatically synced with your [v0.app](https://v0.app) deployments*
 
@@ -15,6 +15,13 @@ Any changes you make to your deployed app will be automatically pushed to this r
 Your project is live at:
 
 **[https://vercel.com/odiseo159-9254s-projects/v0-douyin-claim-website](https://vercel.com/odiseo159-9254s-projects/v0-douyin-claim-website)**
+
+### Vercel environment variables
+
+- `NEXT_PUBLIC_TOKEN_ADDRESS`: DouyinFlap token contract address on BNB Chain.
+- `NEXT_PUBLIC_TWITTER_URL`: full public X/Twitter profile URL.
+
+Redeploy the project after changing either variable because `NEXT_PUBLIC_*` values are embedded during the Next.js build.
 
 ## Build your app
 

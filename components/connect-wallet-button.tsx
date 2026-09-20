@@ -22,7 +22,7 @@ export function ConnectWalletButton() {
       setIsConnecting(true);
       connect({ connector: injected() });
     } catch (error) {
-      console.error('[DouyinVault] Error connecting wallet:', error);
+      console.error('[DouyinFlap] Error connecting wallet:', error);
     } finally {
       setIsConnecting(false);
     }

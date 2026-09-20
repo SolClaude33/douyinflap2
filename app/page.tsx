@@ -7,11 +7,13 @@ import { useLanguage } from '@/lib/i18n';
 import { useTokenHolder } from '@/lib/use-token-holder';
 import { useConnect } from 'wagmi';
 import { injected } from 'wagmi/connectors';
-import { REWARD_PER_VIDEO, VAULT_BASE_BNB, TOKEN_ADDRESS } from '@/lib/token-config';
+import { IS_TOKEN_CONFIGURED, REWARD_PER_VIDEO, VAULT_BASE_BNB, TOKEN_ADDRESS } from '@/lib/token-config';
 import { DOUYIN_FEED } from '@/lib/douyin-feed';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState } from 'react';
+
+const TWITTER_URL = process.env.NEXT_PUBLIC_TWITTER_URL?.trim();
 
 function VaultCounter() {
   const [amount, setAmount] = useState(VAULT_BASE_BNB);
@@ -226,14 +228,14 @@ export default function Home() {
                 <p className="text-2xl font-bold text-amber-400 tabular-nums">
                   {REWARD_PER_VIDEO}
                 </p>
-                <p className="text-xs text-muted-foreground mt-1">BNB / Douyin</p>
+                <p className="text-xs text-muted-foreground mt-1">BNB / video</p>
               </div>
 
               {/* Videos */}
               <div>
                 <p className="text-xs text-muted-foreground uppercase tracking-widest mb-1">{t('availableVideos')}</p>
                 <p className="text-2xl font-bold tabular-nums">{DOUYIN_FEED.length}</p>
-                <p className="text-xs text-muted-foreground mt-1">Douyins</p>
+                <p className="text-xs text-muted-foreground mt-1">Douyin videos</p>
               </div>
             </div>
 
@@ -260,17 +262,19 @@ export default function Home() {
             {/* Contract Address */}
             <div className="mt-4 flex items-center justify-center gap-2">
               <span className="text-xs text-muted-foreground font-mono">
-                CA: {TOKEN_ADDRESS}
+                CA: {IS_TOKEN_CONFIGURED ? TOKEN_ADDRESS : 'SOON'}
               </span>
-              <button
-                onClick={() => navigator.clipboard.writeText(TOKEN_ADDRESS)}
-                className="text-muted-foreground hover:text-foreground transition-colors"
-                title="Copy CA"
-              >
-                <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
-                </svg>
-              </button>
+              {IS_TOKEN_CONFIGURED && (
+                <button
+                  onClick={() => navigator.clipboard.writeText(TOKEN_ADDRESS)}
+                  className="text-muted-foreground hover:text-foreground transition-colors"
+                  title="Copy CA"
+                >
+                  <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012 2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z" />
+                  </svg>
+                </button>
+              )}
             </div>
           </div>
         </div>
@@ -297,7 +301,7 @@ export default function Home() {
               color: 'primary',
               title: t('hiw1Title'),
               desc: t('hiw1Desc'),
-              badge: '10,000 TOKEN min.',
+              badge: '20,000 TOKEN min.',
             },
             {
               icon: (
@@ -320,7 +324,7 @@ export default function Home() {
               color: 'secondary',
               title: t('hiw3Title'),
               desc: t('hiw3Desc'),
-              badge: '0.001 BNB / Douyin',
+              badge: '0.001 BNB / video',
             },
           ].map((item, i) => (
             <div
@@ -360,31 +364,22 @@ export default function Home() {
               <span className="text-xs text-muted-foreground hidden md:block">· {t('poweredBy')}</span>
             </div>
             <div className="flex items-center gap-6">
-              <div className="flex gap-3">
-                <a
-                  href="https://web.telegram.org"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-full bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-colors"
-                  aria-label="Telegram"
-                >
-                  <svg className="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.562 8.161c-.18 1.897-.962 6.502-1.359 8.627-.168.9-.5 1.201-.82 1.23-.697.064-1.226-.461-1.901-.903-1.056-.693-1.653-1.124-2.678-1.8-1.185-.781-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.481-.428-.008-1.252-.241-1.865-.44-.752-.244-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.831-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635.099-.002.321.023.465.14.121.098.155.23.171.324.016.093.036.306.02.472z" />
-                  </svg>
-                </a>
-                <a
-                  href="https://x.com/home"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="w-9 h-9 rounded-full bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-colors"
-                  aria-label="X"
-                >
-                  <svg className="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 24 24">
-                    <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
-                  </svg>
-                </a>
-              </div>
-              <div className="h-5 w-px bg-border" />
+              {TWITTER_URL && (
+                <>
+                  <a
+                    href={TWITTER_URL}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="w-9 h-9 rounded-full bg-primary/10 hover:bg-primary/20 flex items-center justify-center transition-colors"
+                    aria-label="X"
+                  >
+                    <svg className="w-4 h-4 text-primary" fill="currentColor" viewBox="0 0 24 24">
+                      <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                    </svg>
+                  </a>
+                  <div className="h-5 w-px bg-border" />
+                </>
+              )}
               <div className="flex gap-4 text-sm text-muted-foreground">
                 <a href="#" className="hover:text-foreground transition-colors">{t('terms')}</a>
                 <a href="#" className="hover:text-foreground transition-colors">{t('privacy')}</a>

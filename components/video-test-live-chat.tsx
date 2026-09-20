@@ -31,7 +31,7 @@ export function VideoTestLiveChat() {
     {
       id: 'welcome',
       text: t('welcomeMessage'),
-      senderName: 'DouyinVault',
+      senderName: 'DouyinFlap',
       createdAtMs: 0,
       isBot: true,
     },

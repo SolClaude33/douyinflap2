@@ -1,7 +1,7 @@
 'use client';
 
 import { useReadContract, useAccount } from 'wagmi';
-import { TOKEN_ADDRESS, MIN_HOLD_AMOUNT } from './token-config';
+import { TOKEN_ADDRESS, MIN_HOLD_AMOUNT, IS_TOKEN_CONFIGURED } from './token-config';
 
 const ERC20_ABI = [
   {
@@ -13,9 +13,6 @@ const ERC20_ABI = [
   },
 ] as const;
 
-const TOKEN_NOT_CONFIGURED =
-  TOKEN_ADDRESS === '0x0000000000000000000000000000000000000000';
-
 export function useTokenHolder() {
   const { address, isConnected, chainId } = useAccount();
 
@@ -25,7 +22,7 @@ export function useTokenHolder() {
     functionName: 'balanceOf',
     args: address ? [address] : undefined,
     query: {
-      enabled: isConnected && !!address && !TOKEN_NOT_CONFIGURED,
+      enabled: isConnected && !!address && IS_TOKEN_CONFIGURED,
     },
   });
 
@@ -33,13 +30,11 @@ export function useTokenHolder() {
 
   return {
     balance: rawBalance,
-    isHolder: TOKEN_NOT_CONFIGURED
-      ? false
-      : rawBalance !== undefined && rawBalance >= MIN_HOLD_AMOUNT,
+    isHolder: IS_TOKEN_CONFIGURED && rawBalance !== undefined && rawBalance >= MIN_HOLD_AMOUNT,
     isLoading,
     address,
     isConnected,
     chainId,
-    isTokenConfigured: !TOKEN_NOT_CONFIGURED,
+    isTokenConfigured: IS_TOKEN_CONFIGURED,
   };
 }

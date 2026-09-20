@@ -10,8 +10,8 @@ const _geist = Geist({ subsets: ["latin"] });
 const _geistMono = Geist_Mono({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: '抖领',
-  description: '基于 Flap 网络，将抖音流量实时转化为收益。去中心化验证，资金直达钱包。',
+  title: '抖音FLAP | DouyinFlap',
+  description: '连接抖音内容与 Flap 交易手续费，让代币持有者通过观看精选视频累积 BNB 奖励。',
   generator: 'v0.app',
   icons: {
     icon: [

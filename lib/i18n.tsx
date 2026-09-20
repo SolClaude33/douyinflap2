@@ -13,7 +13,7 @@ interface Translations {
 
 export const translations: Translations = {
   // Brand
-  brandName: { zh: '抖领金库', en: 'DouyinVault' },
+  brandName: { zh: '抖音FLAP', en: 'DouyinFlap' },
 
   // Navbar
   howItWorks: { zh: '如何运作', en: 'How It Works' },
@@ -22,22 +22,22 @@ export const translations: Translations = {
   home: { zh: '首页', en: 'Home' },
   backToHome: { zh: '返回首页', en: 'Back to Home' },
   wrongNetwork: { zh: '切换到BNB链', en: 'Switch to BNB Chain' },
-  watchDouyins: { zh: '观看抖音', en: 'Watch Douyins' },
+  watchDouyins: { zh: '观看抖音', en: 'Watch Douyin' },
 
   // Hero
   nowOnFlap: { zh: 'BNB链 · 由Flap手续费驱动', en: 'BNB Chain · Powered by Flap Fees' },
-  heroTitle1: { zh: '观看抖音，', en: 'Watch Douyins,' },
+  heroTitle1: { zh: '观看抖音，', en: 'Watch Douyin,' },
   heroTitle2: { zh: '赚取BNB', en: 'Earn BNB' },
   heroDescription: {
-    zh: '持有我们的代币，观看精选抖音内容，即可从Flap网络的交易手续费中获得BNB奖励。持有者瓜分所有收益。',
-    en: 'Hold our token, watch curated Douyin content, and earn BNB from Flap network trading fees. All fees go directly to holders.',
+    zh: '持有我们的代币并观看精选抖音内容，即可从由Flap网络交易手续费支持的奖励池中累积BNB奖励。',
+    en: 'Hold our token and watch curated Douyin content to accumulate BNB rewards from a pool funded by Flap network trading fees.',
   },
   startWatching: { zh: '连接钱包开始赚取', en: 'Connect Wallet & Start Earning' },
   goToWatch: { zh: '开始观看', en: 'Start Watching' },
 
   // Vault counter
   vaultPool: { zh: '金库总额', en: 'Vault Pool' },
-  rewardRate: { zh: '每个抖音奖励', en: 'Reward per Douyin' },
+  rewardRate: { zh: '每个抖音奖励', en: 'Reward per video' },
   activeHolders: { zh: '活跃持有者', en: 'Active Holders' },
   availableVideos: { zh: '精选视频', en: 'Curated Videos' },
   liveCounter: { zh: '实时累计', en: 'Accumulating Live' },
@@ -50,7 +50,7 @@ export const translations: Translations = {
   },
   step1Title: { zh: '连接钱包', en: 'Connect Wallet' },
   step1Desc: { zh: '使用MetaMask或WalletConnect连接', en: 'Connect with MetaMask or WalletConnect' },
-  step2Title: { zh: '持有10,000代币', en: 'Hold 20,000 TOKEN' },
+  step2Title: { zh: '持有20,000代币', en: 'Hold 20,000 TOKEN' },
   step2Desc: { zh: '在BNB链上持有至少20,000个代币', en: 'Hold at least 20,000 TOKEN on BNB Chain' },
   step3Title: { zh: '观看并赚取', en: 'Watch & Earn' },
   step3Desc: { zh: '每观看一个完整抖音获得0.001 BNB', en: 'Earn 0.001 BNB per complete Douyin' },
@@ -64,11 +64,11 @@ export const translations: Translations = {
   howItWorksTitle: { zh: '如何运作', en: 'How It Works' },
   howItWorksDescription: {
     zh: 'Flap网络上的每笔代币交易都会产生手续费，这些手续费进入金库，由观看抖音的持有者瓜分。',
-    en: 'Every token trade on Flap generates fees that flow into the vault, distributed to holders who watch Douyins.',
+    en: 'Every token trade on Flap generates fees that flow into the vault, distributed to holders who watch Douyin videos.',
   },
   hiw1Title: { zh: '持有代币', en: 'Hold TOKEN' },
   hiw1Desc: { zh: '在BNB链上持有至少20,000个代币以获得参与资格', en: 'Hold at least 20,000 TOKEN on BNB Chain to qualify' },
-  hiw2Title: { zh: '观看精选抖音', en: 'Watch Curated Douyins' },
+  hiw2Title: { zh: '观看精选抖音', en: 'Watch Curated Douyin Videos' },
   hiw2Desc: { zh: '浏览我们精选的抖音内容，每个视频自动计时', en: 'Browse our curated Douyin feed — each video auto-timed' },
   hiw3Title: { zh: '赚取BNB', en: 'Earn BNB' },
   hiw3Desc: { zh: '每看完一个视频累积0.001 BNB，由金库主手动分配', en: 'Accumulate 0.001 BNB per video, distributed manually from the vault' },
@@ -81,10 +81,10 @@ export const translations: Translations = {
   poweredBy: { zh: '由Flap Network提供支持', en: 'Powered by Flap Network' },
 
   // Watch page
-  watchTitle: { zh: '观看抖音并赚取', en: 'Watch Douyins & Earn' },
+  watchTitle: { zh: '观看抖音并赚取', en: 'Watch Douyin & Earn' },
   watchDesc: { zh: '观看完整视频以累积BNB奖励', en: 'Watch each video completely to accumulate BNB rewards' },
   sessionEarnings: { zh: '本次收益', en: 'Session Earnings' },
-  videosWatched: { zh: '已完成视频', en: 'Douyins Completed' },
+  videosWatched: { zh: '已完成视频', en: 'Videos Completed' },
   earnedThisSession: { zh: '本次累计', en: 'Earned This Session' },
   watchProgress: { zh: '观看进度', en: 'Watch Progress' },
   videoOf: { zh: '视频', en: 'Video' },
@@ -112,8 +112,8 @@ export const translations: Translations = {
   // How It Works page
   howItWorksPageTitle: { zh: '如何运作', en: 'How It Works' },
   howItWorksPageDesc: {
-    zh: '抖领金库将Flap代币交易手续费直接奖励给观看抖音内容的代币持有者。',
-    en: 'DouyinVault routes Flap token trading fees directly to token holders who watch Douyin content.',
+    zh: '抖音FLAP将Flap代币交易手续费汇入奖励金库，观看抖音内容的代币持有者可累积BNB奖励。',
+    en: 'DouyinFlap routes Flap token trading fees into a reward vault where token holders can accumulate BNB rewards by watching Douyin content.',
   },
   vaultMechanicsTitle: { zh: '金库运作机制', en: 'Vault Mechanics' },
   vaultMechanicsDesc: {
@@ -122,7 +122,7 @@ export const translations: Translations = {
   },
   mechanic1: { zh: '代币在Flap上交易产生手续费', en: 'Token trades on Flap generate fees' },
   mechanic2: { zh: '手续费积累在金库中', en: 'Fees accumulate in the vault' },
-  mechanic3: { zh: '持有者通过观看抖音赚取份额', en: 'Holders earn their share by watching Douyins' },
+  mechanic3: { zh: '持有者通过观看抖音赚取份额', en: 'Holders earn their share by watching Douyin videos' },
   mechanic4: { zh: '每周手动分配到钱包', en: 'Distributed weekly to wallets manually' },
   requirementsTitle: { zh: '参与要求', en: 'Requirements' },
   req1: { zh: '在BNB链上持有至少20,000个代币', en: 'Hold at least 20,000 TOKEN on BNB Chain' },
@@ -132,7 +132,7 @@ export const translations: Translations = {
 
   // FAQ
   faq: { zh: '常见问题', en: 'FAQ' },
-  faqDescription: { zh: '关于抖领金库您需要了解的一切', en: 'Everything you need to know about DouyinVault' },
+  faqDescription: { zh: '关于抖音FLAP您需要了解的一切', en: 'Everything you need to know about DouyinFlap' },
   faq1Q: { zh: '什么是Flap网络？', en: 'What is Flap Network?' },
   faq1A: {
     zh: 'Flap是BNB链上的meme代币平台，每笔交易会产生手续费。这些手续费流入我们的金库，分配给持有代币并观看抖音内容的用户。',
@@ -158,8 +158,8 @@ export const translations: Translations = {
   liveChat: { zh: '实时聊天', en: 'Live Chat' },
   realTimeInteraction: { zh: '持有者专属频道', en: 'Holders-only channel' },
   welcomeMessage: {
-    zh: '欢迎来到抖领金库！观看抖音，赚取BNB。',
-    en: 'Welcome to DouyinVault! Watch Douyins, earn BNB.',
+    zh: '欢迎来到抖音FLAP！观看抖音，赚取BNB。',
+    en: 'Welcome to DouyinFlap! Watch Douyin, earn BNB.',
   },
   systemResponse: {
     zh: '消息已收到。继续观看以累积奖励。',

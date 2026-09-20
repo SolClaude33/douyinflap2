@@ -128,14 +128,14 @@ export default function HowItWorks() {
               {
                 num: 1,
                 title: t('step1Title'),
-                desc: t('connectWalletDesc') ?? t('step1Desc'),
+                desc: t('step1Desc'),
                 badges: ['MetaMask', 'WalletConnect', 'BNB Chain'],
               },
               {
                 num: 2,
                 title: t('step2Title'),
                 desc: t('req1'),
-                badges: ['10,000 TOKEN min.', 'BNB Chain'],
+                badges: ['20,000 TOKEN min.', 'BNB Chain'],
               },
               {
                 num: 3,

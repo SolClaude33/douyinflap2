@@ -161,7 +161,7 @@ function WatchSession() {
               <div className="absolute top-3 left-1/2 -translate-x-1/2">
                 <div className="bg-background/90 backdrop-blur-sm border border-primary/50 rounded-full px-3 py-1.5 flex items-center gap-1.5">
                   <span className="w-1.5 h-1.5 rounded-full bg-primary animate-pulse" />
-                  <span className="text-xs font-semibold text-primary">DouyinVault · Verified</span>
+                  <span className="text-xs font-semibold text-primary">DouyinFlap · Verified</span>
                 </div>
               </div>
               {/* Timer ring overlay */}
@@ -191,7 +191,7 @@ function WatchSession() {
             <div className="p-4 flex items-center justify-between border-t border-border">
               <div className="flex flex-wrap gap-2">
                 <span className="px-2.5 py-1 bg-primary/10 text-primary text-xs rounded-full border border-primary/20">
-                  #DouyinVault
+                  #DouyinFlap
                 </span>
                 <span className="px-2.5 py-1 bg-amber-500/10 text-amber-400 text-xs rounded-full border border-amber-500/20">
                   BNB Chain
